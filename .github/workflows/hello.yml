@@ -1,0 +1,20 @@
+# workflow
+# Should have name 
+name: Hello
+# jobs 
+# Should ve inside the Workflows
+# On tell when the workflow should run (give indentation by tab)
+on:
+  workflow_dispatch:
+# Job tells what workflows should do,there can be one or more than one jobs, hence we write jobs
+# Jobs is an object so need indentation
+
+jobs:
+  # 1st jobs (give indentation)
+   Say-hello:
+   # create a ephermal container with ubuntu running
+      runs-on: ubuntu-latest
+     # That ephermal container will have step to excute,hence name those step and use run:run has command
+      steps:
+        - name: say hello to everyone
+          run: echo " Hello Github"
