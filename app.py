@@ -1,5 +1,5 @@
 # Multiplication table (from 1 to 10) in Python
-
+# this code for
 num = 12
 
 # To take input from the user
